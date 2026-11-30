@@ -1,0 +1,10 @@
+<Project>
+
+  <!-- Settings shared by every project of the solution. -->
+  <PropertyGroup>
+    <LangVersion>9.0</LangVersion>
+    <!-- net5.0 is out of support: silence NETSDK1138, the target is chosen on purpose. -->
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+
+</Project>
